@@ -1,0 +1,10 @@
+bin/
+logs/
+reports/
+ledger/
+backups/
+forensics/
+deploy/
+*.o
+*.out
+.DS_Store
